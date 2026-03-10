@@ -1,0 +1,106 @@
+body{
+font-family:Segoe UI;
+background:linear-gradient(120deg,#5f9cff,#9d7bff);
+margin:0;
+}
+
+.container{
+width:800px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.title{
+text-align:center;
+margin-bottom:20px;
+}
+
+.form{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:10px;
+margin-bottom:20px;
+}
+
+input{
+padding:10px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+.addBtn{
+background:#4CAF50;
+color:white;
+}
+
+button{
+padding:8px 14px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.tableHeader{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+}
+
+.search{
+width:200px;
+}
+
+.excelBtn{
+background:#2e7d32;
+color:white;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:#6a5acd;
+color:white;
+padding:10px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+.editBtn{
+background:orange;
+color:white;
+}
+
+.deleteBtn{
+background:#e53935;
+color:white;
+}
+
+.count{
+margin-bottom:10px;
+font-weight:bold;
+}
+
+.loader{
+border:6px solid #eee;
+border-top:6px solid #6a5acd;
+border-radius:50%;
+width:40px;
+height:40px;
+animation:spin 1s linear infinite;
+margin:auto;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg)}
+100%{transform:rotate(360deg)}
+}
